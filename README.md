@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm SHOBHIT VATS 👋
 
-<!--
-**shobhitvats17042008/shobhitvats17042008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engineering Data-Driven Systems & Exploring AI Applications**
 
-Here are some ideas to get you started:
+I am a builder transitioning into the engineering and data science space. I focus on identifying inefficiencies and engineering digital, algorithmic solutions using modern tech stacks and AI tools. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Focus
+* **Systems Architecture:** Building relational databases and automated workflows.
+* **Academic Engineering:** Pursuing dual tracks in engineering and data science.
+* **AI Integration:** Leveraging LLMs to accelerate coding, documentation, and logic design. 
+
+### 🛠️ Tech Stack & Tools
+* **Languages & Scripting:** Python (Learning), SQL (Learning)
+* **Systems & Logic:** Notion APIs, Relational Database Structuring
+* **AI & Prompt Engineering:** Advanced LLM workflow integration
+
+### 📊 Featured Project
+* **[Spaced Repetition & Error Tracking Engine](https://synonymous-shawl-73a.notion.site/The-AI-Optimized-JEE-Chemistry-Survival-Guide-Open-Source-Project-39b446c17250809b8cbcdcc778a07342?source=copy_link):** Engineered a digital ecosystem to combat memory decay using a 1-3-7-21 algorithmic protocol. 
+
+---
+📫 **Let's Connect:**shobhitvats17042008@gmail.com
